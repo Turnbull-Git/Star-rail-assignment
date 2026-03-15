@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cipher",
+    "name": "Cipher",
+    "title": "Fleet-Footed Traveler",
+    "image": "https://www.destructoid.com/wp-content/uploads/2025/04/hsr-cipher-splash-art.jpg?fit=1200%2C675",
+    "rarity": 5,
+    "element": "Quantum",
+    "combatPath": "Nihility",
+    "quote": "Cifera? Ah, so you've heard of me... But few call me by that name these days. Call me Cipher. It's sharper and swifter, like the wind itself. A perfect name for a master thief, don't you think?"
+  },
+  {
+    "id": "firefly",
+    "name": "Firefly",
+    "title": "Molten Knight",
+    "image": "https://images3.alphacoders.com/136/1367719.jpeg",
+    "rarity": 5,
+    "element": "Fire",
+    "combatPath": "Destruction",
+    "quote": "Fyreflies are such magical creatures, aren't they? They may throw themselves at a flame or suddenly grow old, but every night before that, they will shine brighter than the stars."
+  },
+  {
+    "id": "fugue",
+    "name": "Fugue",
+    "title": "Traveler of No Return",
+    "image": "https://assetsio.gnwcdn.com/Honkai-Star-Rail-Fugue-materials%2C-kit%2C-and-Eidolons-cover.jpg?width=1200&height=600&fit=crop&enable=upscale&auto=webp",
+    "rarity": 5,
+    "element": "Fire",
+    "combatPath": "Nihility",
+    "quote": "Benefactor, though the Cosmos stretches far and wide, and the stars fill the sky, as long as we hold each other in our thoughts, there will always be a chance for reunion."
+  },
+  {
+    "id": "hysilens",
+    "name": "Hysilens",
+    "title": "Wave-Strumming Knight",
+    "image": "https://embed.pixiv.net/pixivision/en/a/11011/ogimage.jpg",
+    "rarity": 5,
+    "element": "Physical",
+    "combatPath": "Nihility",
+    "quote": "Helektra? That name has long since sunk into the depths of the past... Ah, it's you, little gray fry. Call me Hysilens. I am the Knight Commander of the holy city, and I will remain on watch — I will not let the storms of fate cloud your eyes."
+  },
+  {
+    "id": "moze",
+    "name": "Moze",
+    "title": "The Crow-Feathered Weirdo",
+    "image": "https://assetsio.gnwcdn.com/Honkai-Star-Rail-Moze-materials%2C-kit%2C-and-Eidolons-cover.jpg?width=1600&height=900&fit=crop&quality=100&format=png&enable=upscale&auto=webp",
+    "rarity": 4,
+    "element": "Lightning",
+    "combatPath": "The Hunt",
+    "quote": "Some people are silent because they have no desires. Some are silent because they have no thoughts. I am silent only because I do not wish to speak."
+  },
+  {
+    "id": "thedahlia",
+    "name": "The Dahlia",
+    "title": "Cold Flames of Deviation",
+    "image": "https://assetsio.gnwcdn.com/Honkai-Star-Rail-The-Dahlia-Header.jpeg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+    "rarity": 5,
+    "element": "Fire",
+    "combatPath": "Nihility",
+    "quote": "Your memories... are quite thorny. So, why don't we start with me laying my thoughts bare...? My name is Constance, and those who have fallen to my charms call me 'The Dahlia.' Don't be afraid. Come with me. In this duet belonging only to the two of us, you will learn how the past is being cremated and how the future is being buried..."
+  },
+  {
+    "id": "yukong",
+    "name": "Yukong",
+    "title": "Helm Master of the Xianzhou Aliiance",
+    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/06/honkai-star-rail-yukong-character-builds-best-light-cones-relics-traces.jpg?w=1600&h=1200&fit=crop",
+    "rarity": 4,
+    "element": "Imaginary",
+    "combatPath": "Harmony",
+    "quote": "Some were born to be poets, some to be warriors — I was born to mingle among the stars."
+  }
+]
